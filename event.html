@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Event Registration 2026</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    <center>
+        <!-- Event Banner Image -->
+        <img src="banner.jpg" alt="Event Banner" width="600">
+
+        <h1> Tech Conference 2026</h1>
+
+        <!-- Promotional Video -->
+        <h3>Watch the Event Promo</h3>
+        <video width="600" controls>
+            <source src="video.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+
+        <!-- Intro Audio -->
+        <h3>Listen to the Event Intro</h3>
+        <audio controls>
+            <source src="intro-audio.mp3" type="audio/mpeg">
+            Your browser does not support the audio element.
+        </audio>
+
+        <hr width="600">
+
+        <!-- Event Registration Form -->
+        <h2>Register for the Event</h2>
+        <form action="#" method="POST" enctype="multipart/form-data">
+            <table border="0">
+                <tr>
+                    <td align="right">Full Name:</td>
+                    <td><input type="text" name="full_name" required></td>
+                </tr>
+                <tr>
+                    <td align="right">Email Address:</td>
+                    <td><input type="email" name="user_email" required></td>
+                </tr>
+                <tr>
+                    <td align="right">Date of Birth:</td>
+                    <td><input type="date" name="dob" required></td>
+                </tr>
+                <tr>
+                    <td align="right">Gender:</td>
+                    <td>
+                        <input type="radio" id="male" name="gender" value="male"> Male
+                        <input type="radio" id="female" name="gender" value="female"> Female
+                    </td>
+                </tr>
+                <tr>
+                    <td align="right">Ticket Type:</td>
+                    <td>
+                        <select name="ticket">
+                            <option value="standard">Standard</option>
+                            <option value="vip">VIP</option>
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <td align="right">Special Requests:</td>
+                    <td><textarea name="comments" rows="4" cols="20"></textarea></td>
+                </tr>
+                <tr>
+                    <td align="right">Upload ID:</td>
+                    <td><input type="file" name="id_file"></td>
+                </tr>
+                <tr>
+                    <td></td>
+                    <td><input type="submit" value="Submit Registration"></td>
+                </tr>
+            </table>
+        </form>
+        
+        <p>&copy; 2026 Tech Events</p>
+    </center>
+</body>
+</html>
